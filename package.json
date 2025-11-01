@@ -1,0 +1,37 @@
+{
+  "name": "projet-la-taupe-back",
+  "version": "1.0.0",
+  "description": "API du projet LA TAUPE",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/O-clock-Robin/projet-la-taupe-back.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/O-clock-Robin/projet-la-taupe-back/issues"
+  },
+  "homepage": "https://github.com/O-clock-Robin/projet-la-taupe-back#readme",
+  "dependencies": {
+    "@googlemaps/google-maps-services-js": "^3.1.16",
+    "@googlemaps/js-api-loader": "^1.12.1",
+    "axios": "^0.21.1",
+    "bcrypt": "^5.0.1",
+    "classnames": "^2.3.1",
+    "cors": "^2.8.5",
+    "dotenv": "^10.0.0",
+    "email-validator": "^2.0.4",
+    "express": "^4.17.1",
+    "geolib": "^3.3.1",
+    "jsonwebtoken": "^8.5.1",
+    "multer": "^1.4.2",
+    "node": "^16.3.0",
+    "pg": "^8.6.0",
+    "sequelize": "^6.6.2"
+  },
+  "keywords": []
+}

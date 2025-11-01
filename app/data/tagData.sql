@@ -1,0 +1,21 @@
+INSERT INTO tag ("name")
+VALUES
+    ('Terrasses'),
+    ('Concerts'),
+    ('Sports'),
+    ('Evènements'),
+    ('Jeux de sociétés'),
+    ('Karaoké'),
+    ('Jeux vidéos'),
+    ('Chichas'),
+    ('Bar à fruits'),
+    ('Tapas'),
+    ('Pizzas'),
+    ('eSports'),
+    ('Bar à vins'),
+    ('Bar à bières'),
+    ('Bar à cocktails'),
+    ('After-work'),
+    ('Salades'),
+    ('Biere-Pong'),
+    ('Arcades');
